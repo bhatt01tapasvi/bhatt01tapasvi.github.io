@@ -1,6 +1,7 @@
 // Motion and layout extras. Pairs with css/theme.css.
 (function () {
-    var narrow = window.matchMedia("(max-width: 1023px)");
+    var phone = window.matchMedia("(max-width: 767px)");
+    var started = false;
     var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     function all(selector, root) {
@@ -70,7 +71,7 @@
                 set(false);
             }
         });
-        narrow.addListener(function () {
+        phone.addListener(function () {
             set(false);
         });
     }
@@ -92,8 +93,8 @@
             return;
         }
         var cards = all(".news-card", grid);
-        var tabs = make("div", "m-tabs");
-        var controls = make("div", "m-controls");
+        var tabs = make("div", "m-only m-tabs");
+        var controls = make("div", "m-only m-controls");
         var bar = make("span", "", make("div", "m-progress", controls));
 
         function isMedia(card) {
@@ -147,15 +148,13 @@
             return;
         }
         var items = all(".portfolio-item", section);
-        var marquee = make("div", "m-marquee");
+        var marquee = make("div", "m-only m-marquee");
         var half = Math.ceil(items.length / 2);
 
         [items.slice(0, half), items.slice(half)].forEach(function (group) {
             var row = make("div", "m-marquee-row", marquee);
-            // The loop slides by half the row, so each half (three passes) must
-            // be wider than the screen. Only the first pass is exposed to readers.
-            [0, 1, 2, 3, 4, 5].forEach(function (pass) {
-                var isCopy = pass > 0;
+            // Two identical passes so the loop has no seam.
+            [false, true].forEach(function (isCopy) {
                 group.forEach(function (item) {
                     var link = item.querySelector(".portfolio-link");
                     var tile = link.cloneNode(false);
@@ -222,6 +221,9 @@
 
         function frame() {
             queued = false;
+            if (!phone.matches) {
+                return;
+            }
             var height = window.innerHeight;
 
             if (words.length) {
@@ -261,14 +263,24 @@
         frame();
     }
 
-    var statement = document.querySelector(".m-statement");
-    if (statement && !calm) {
-        splitWords(statement, "m-word", []);
+    function start() {
+        if (started || !phone.matches) {
+            return;
+        }
+        started = true;
+
+        var statement = document.querySelector(".m-statement");
+        if (statement && !calm) {
+            splitWords(statement, "m-word", []);
+        }
+        menu();
+        headings();
+        awards();
+        projects();
+        reveals();
+        scrolling();
     }
-    menu();
-    headings();
-    awards();
-    projects();
-    reveals();
-    scrolling();
+
+    phone.addListener(start);
+    start();
 })();
