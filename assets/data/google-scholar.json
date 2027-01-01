@@ -3,44 +3,58 @@
     "name": "Tapasvi Bhatt",
     "user_id": "6h51W0EAAAAJ",
     "url": "https://scholar.google.com/citations?user=6h51W0EAAAAJ&hl=en",
-    "total_citations": 50,
-    "h_index": 3,
+    "total_citations": 73,
+    "h_index": 4,
     "i10_index": 2,
-    "last_synced_utc": "2026-04-02T02:30:28.979098+00:00",
-    "last_sync_attempt_utc": "2026-12-01T21:06:43.374791+00:00",
-    "sync_error": "HTTPError: 403 Client Error: Forbidden for url: https://scholar.google.com/citations?user=6h51W0EAAAAJ&hl=en&view_op=list_works&sortby=pubdate"
+    "last_synced_utc": "2027-01-01T11:06:38.238535+00:00"
   },
   "publications": [
     {
-      "title": "Passive enhancement of sub-zero temperature retention in eutectic cold boxes: An experimental assessment of coatings and multilayer foil insulation",
+      "title": "Passive enhancement of sub-zero temperature retention in eutectic cold boxes: an experimental assessment of coatings and multilayer foil insulation",
       "authors": "H Saeedipour, T Bhatt, EYK Ng, N Sachdeva, A Chakraborty, CT Howe",
       "venue": "International Journal of Thermal Sciences 220, 110418, 2026",
       "year": 2026,
-      "citations": 0,
+      "citations": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:roLk4NBRz8UC"
     },
     {
-      "title": "Microchannel Heat Exchangers",
-      "authors": "N Maurya, N Jain, T Bhatt, S Kumar, S Bhattacharyya",
-      "venue": "Advanced Applications in Heat Exchanger Technologies, 220-240, 2026",
+      "title": "Bio-fiber envelopes for digital twin-enabled thermal management: Decoupling cold-chain from high-global warming potential insulations",
+      "authors": "T Bhatt, D Sharma, EYK Ng, H Le Ferrand",
+      "venue": "Journal of Cleaner Production 580, 149702, 2026",
       "year": 2026,
       "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:_FxGoFyzp5QC"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:kNdYIx-mwKoC"
+    },
+    {
+      "title": "PATENT: Bio-fiber envelopes for digital twin-enabled thermal management: Decoupling cold-chain from high-global warming potential insulations",
+      "authors": "H Le Ferrand, EYK Ng, T Bhatt, D Sharma",
+      "venue": "SG Patent App. 10,202,602,901 W, 2026",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:3fE2CSJIrl8C"
+    },
+    {
+      "title": "MkAtt-SDN2GO: A Preliminary Multi-Modal Attention Framework for Human Protein Function Prediction",
+      "authors": "KV Jhawar, T Bhatt, R Sunil, L Wang",
+      "venue": "Proceedings of the 17th ACM International Conference on Bioinformatics\u00a0\u2026, 2026",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:5nxA0vEk-isC"
     },
     {
       "title": "Effect of mechanical vibration and its influence on thermal performance of a nanofluid heat exchanger",
       "authors": "S Bhattacharyya, T Bhatt, DK Vishwakarma, AC Benim, J Abraham",
       "venue": "Numerical Heat Transfer, Part A: Applications 86 (16), 5492-5515, 2025",
       "year": 2025,
-      "citations": 3,
+      "citations": 5,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:9yKSN-GCB0IC"
     },
     {
-      "title": "Sustaining Vaccine Potency in Cold Chain Logistics: Numerical Analysis of Extended Cooling Duration in Glycerol-Infused n-Tetradecane Phase-Change Materials",
+      "title": "Sustaining vaccine potency in cold chain logistics: Numerical analysis of extended cooling duration in glycerol-infused n-tetradecane phase-change materials",
       "authors": "T Bhatt, N Jain, E Yin Kwee Ng",
       "venue": "Fluids 10 (2), 32, 2025",
       "year": 2025,
-      "citations": 2,
+      "citations": 4,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:eQOLeE2rZwMC"
     },
     {
@@ -48,7 +62,7 @@
       "authors": "S Bhattacharyya, B Souayeh, J Saad, Z Alherz, N Jain, T Bhatt",
       "venue": "Journal of Thermal Analysis and Calorimetry 150 (8), 6589-6609, 2025",
       "year": 2025,
-      "citations": 1,
+      "citations": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:WF5omc3nYNoC"
     },
     {
@@ -58,6 +72,14 @@
       "year": 2025,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:hqOjcs7Dif8C"
+    },
+    {
+      "title": "Microchannel Heat Exchangers",
+      "authors": "N Maurya, N Jain, T Bhatt, S Kumar, S Bhattacharyya",
+      "venue": "Advanced Applications in Heat Exchanger Technologies, 220-240, 2025",
+      "year": 2025,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:_FxGoFyzp5QC"
     },
     {
       "title": "8 Microchannel Heat Exchangers",
@@ -80,7 +102,7 @@
       "authors": "T Bhatt, M Baser, A Tyagi, EYK Ng",
       "venue": "Applied Thermal Engineering 255, 123962, 2024",
       "year": 2024,
-      "citations": 19,
+      "citations": 25,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:qjMakFHDy7sC"
     },
     {
@@ -88,7 +110,7 @@
       "authors": "S Bhattacharyya, T Bhatt, AE Abed, R Bennacer",
       "venue": "Journal of Thermal Analysis and Calorimetry 149 (17), 9937-9953, 2024",
       "year": 2024,
-      "citations": 2,
+      "citations": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:IjCSPb-OGe4C"
     },
     {
@@ -96,7 +118,7 @@
       "authors": "S Bhattacharyya, N Jain, T Bhatt, H Yasmin, M Sharifpur",
       "venue": "Results in Engineering 20, 101473, 2023",
       "year": 2023,
-      "citations": 23,
+      "citations": 32,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:u5HHmVD_uO8C"
     },
     {
@@ -106,6 +128,22 @@
       "year": 2023,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:Y0pCki6q_DkC"
+    },
+    {
+      "title": "Physics-informed bypass modelling for reduced-order lattice Boltzmann simulation of phase-change heat transfer with application to passive cold-chain packaging",
+      "authors": "T Bhatt, S Jain, EYK NG",
+      "venue": "Available at SSRN 7205842, 0",
+      "year": null,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:8k81kl-MbHgC"
+    },
+    {
+      "title": "Results in Engineering",
+      "authors": "S Bhattacharyya, N Jain, T Bhatt, H Yasmin, M Sharifpur",
+      "venue": "",
+      "year": null,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6h51W0EAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=6h51W0EAAAAJ:0EnyYjriUFMC"
     }
   ]
 }
